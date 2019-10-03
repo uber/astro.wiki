@@ -1,1 +1,1 @@
-Welcome to the astro wiki!
+This wiki contains additional development information for astro. For the usage examples please refer to README.
