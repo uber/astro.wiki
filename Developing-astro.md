@@ -5,8 +5,10 @@
 3. You will need a GitHub Token to publish new release to GitHub. Generate it on [https://github.com/settings/tokens](https://github.com/settings/tokens).
 4. Run from your local astro repo:
 ```
-docker run --rm --privileged -v $PWD:/go/src/github.com/uber/astro -v /var/run/docker.sock:/var/run/docker.sock \
--w /go/src/github.com/uber/astro -e GITHUB_TOKEN=<your token> goreleaser/goreleaser release --rm-dist --skip-validate
+docker run --rm --privileged -v $PWD:/go/src/github.com/uber/astro \
+-v /var/run/docker.sock:/var/run/docker.sock \
+-w /go/src/github.com/uber/astro -e GITHUB_TOKEN=<your token> \
+goreleaser/goreleaser release --rm-dist --skip-validate
 ``` 
 This will publish a new release to GitHub.
 
